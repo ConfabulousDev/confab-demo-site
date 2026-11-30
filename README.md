@@ -1,6 +1,11 @@
 # confab-demo-site
 
-Infra-as-code for [`code-demo.confabulous.dev`](https://code-demo.confabulous.dev) — the public, read-only Confabulous demo instance. Published as a worked example of self-hosting Confabulous; the canonical guide is [`confab-web/SELF-HOSTING.md`](https://github.com/ConfabulousDev/confab-web/blob/main/SELF-HOSTING.md).
+> [!WARNING]
+> **Retired on 2026-11-29. This repository is archived.** The public demo at `code-demo.confabulous.dev` has been shut down. Its VM, firewall, DNS record and API key were all deleted. Nothing here is deployed, and the hostname no longer resolves.
+>
+> The files are kept for reference only, as a worked example of a Linode + Docker Compose + Caddy deployment. They pin confab-web v0.8.0 and won't be updated. For current self-hosting instructions, see [`confab-web/SELF-HOSTING.md`](https://github.com/ConfabulousDev/confab-web/blob/main/SELF-HOSTING.md). Demo mode (`DEMO_IDENTITY_EMAIL`) is still a supported feature of confab-web.
+
+Infra-as-code for `code-demo.confabulous.dev` (retired), which was the public, read-only Confabulous demo instance. Published as a worked example of self-hosting Confabulous; the canonical guide is [`confab-web/SELF-HOSTING.md`](https://github.com/ConfabulousDev/confab-web/blob/main/SELF-HOSTING.md).
 
 Single Linode VM (~$7/mo: $5 Nanode 1GB + $2 Backups) running the standard self-hosting docker-compose stack — Postgres, MinIO, app, worker, Caddy — behind the Cloudflare proxy.
 
